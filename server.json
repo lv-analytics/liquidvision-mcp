@@ -3,7 +3,7 @@
   "name": "app.liquidvision/derivatives",
   "title": "LiquidVision — Crypto Derivatives Data",
   "description": "Crypto derivatives data and answers for AI agents: smart money, liquidations, funding, 13 venues",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "websiteUrl": "https://liquidvision.app",
   "repository": {
     "url": "https://github.com/lv-analytics/liquidvision-mcp",
